@@ -13,4 +13,4 @@ Sem III IoT & Cloud Skill Lab prototype using ESP32, an LDR photoresistor module
 - `docs/README.md` — Additional project notes
 
 ## Wokwi Project
-`[Paste your Wokwi share link here]`
+(https://wokwi.com/projects/481909100701773825)
